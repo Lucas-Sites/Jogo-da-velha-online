@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Velha - Multiplayer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Multiplayer Online</h1>
+        
+        <div class="lobby-section">
+            <div class="actions">
+                <button class="action-btn" id="createRoomBtn">Criar Sala</button>
+                <button class="action-btn" onclick="location.href='index.html'">Voltar</button>
+            </div>
+
+            <h2>Salas Disponíveis</h2>
+            <div class="rooms-list" id="roomsList">
+                <p style="color: #999;">Conectando ao servidor...</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="createRoomModal">
+        <div class="modal-content">
+            <h2>Criar Sala</h2>
+            <div class="form-group">
+                <label>Nome da Sala:</label>
+                <input type="text" id="roomName" placeholder="Digite o nome da sala">
+            </div>
+            <div class="form-group">
+                <label>Senha:</label>
+                <input type="password" id="roomPassword" placeholder="Digite a senha">
+            </div>
+            <div class="error" id="createError"></div>
+            <div class="modal-buttons">
+                <button class="action-btn btn-cancel" id="cancelCreateBtn">Cancelar</button>
+                <button class="action-btn" id="confirmCreateBtn">Criar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="joinRoomModal">
+        <div class="modal-content">
+            <h2>Entrar na Sala</h2>
+            <p id="joinRoomName"></p>
+            <div class="form-group">
+                <label>Senha:</label>
+                <input type="password" id="joinPassword" placeholder="Digite a senha">
+            </div>
+            <div class="error" id="joinError"></div>
+            <div class="modal-buttons">
+                <button class="action-btn btn-cancel" id="cancelJoinBtn">Cancelar</button>
+                <button class="action-btn" id="confirmJoinBtn">Entrar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="multiplayer.js"></script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-const WebSocket = require('ws');
+const WebSocket = require('ws://jogo-da-velha-online-7eoh.onrender.com');
 const http = require('http');
 
 const server = http.createServer();

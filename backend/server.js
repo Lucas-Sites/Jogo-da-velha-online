@@ -1,4 +1,4 @@
-const WebSocket = require('ws://jogo-da-velha-online-7eoh.onrender.com');
+const WebSocket = require('ws');
 const http = require('http');
 
 const server = http.createServer();
@@ -318,7 +318,9 @@ wss.on('connection', (ws) => {
     });
 });
 
-server.listen(3000, () => {
-    console.log('Servidor rodando na porta 3000');
-    console.log('WebSocket disponível em ws://localhost:3000');
+const PORT = process.env.PORT || 3000;
+
+server.listen(PORT, () => {
+    console.log(`Servidor rodando na porta ${PORT}`);
+    console.log(`WebSocket disponível`);
 });

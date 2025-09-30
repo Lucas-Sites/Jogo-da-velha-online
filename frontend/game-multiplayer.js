@@ -30,7 +30,7 @@ const winPatterns = [
 ];
 
 function connectWebSocket() {
-    ws = new WebSocket('ws://localhost:3000');
+    ws = new WebSocket('wss://jogo-da-velha-online-7eoh.onrender.com');
 
     ws.onopen = () => {
         console.log('Conectado ao jogo');
